@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Forms</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <div id="myId">
+        <form action="" id="surveyForm">
+          <label for="">Name</label> <br />
+          <input type="text" placeholder="Name" /> <br />
+          <br />
+          <label for="">Email</label> <br />
+          <input type="email" placeholder="Email" /> <br />
+          <br />
+
+          <label for="">How satisfied are you with our service?</label> <br />
+          <select
+            name="How satisfied are you with our service?"
+            id="satisfaction"
+          >
+            <option value="">Very Satisfied</option>
+            <option value="">Satisfied</option>
+            <option value="">Neutral</option>
+            <option value="">Dissatisfied</option>
+            <option value="">Very Dissatisfied</option>
+          </select>
+          <br />
+
+          <label for="">Would you recommend us to a friend?</label> <br />
+          <label for="">Yes</label>
+          <input type="radio" name="recommendation" value="Yes" /> <br />
+          <label for="">No</label>
+          <input type="radio" name="recommendation" value="No" /> <br /><br />
+
+          <textarea
+            name="Additional comments"
+            id="comments"
+            placeholder="Additional comments"
+          ></textarea>
+          <br />
+
+          <button id="submitBtn"><div class="buttonText">Submit</div></button>
+        </form>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
+<!--<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eventListiner</title>
+  </head>
+  <body>
+    <div id="box">
+      <button id="btn1">click me</button>
+      <button id="btn2">click me</button>
+      <input type="radio" />
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>-->

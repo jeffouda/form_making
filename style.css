@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#myId {
+  margin: 15px;
+  padding: 100px;
+  max-width: fit-content;
+  max-height: 100vh;
+}
+#surveyForm {
+  border: 5px solid black;
+  border-radius: 10px;
+
+  padding: 20px;
+  background-color: rgb(255, 228, 196, 0.6);
+}
+
+label {
+  font-size: 18px;
+}
+input {
+  margin: 10px;
+  padding: 10px;
+}
+select {
+  margin: 10px;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+#submitBtn {
+  margin: 5px;
+  padding: 5px;
+  background-color: black;
+}
+.buttonText {
+  color: white;
+}
+#submitBtn:hover {
+  background-color: red;
+}
